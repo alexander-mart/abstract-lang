@@ -1,0 +1,58 @@
+[{:lex :lex/must,
+  :pos :verb,
+  :feats {:tense :pres},
+  :deps
+  [{:rel :advcl,
+    :lex :lex/overflow,
+    :pos :verb,
+    :feats {:tense :past},
+    :deps
+    [{:rel :mark, :lex :lex/if, :pos :sconj}
+     {:rel :nsubj,
+      :entity :svc/queue,
+      :lex :lex/queue,
+      :pos :noun,
+      :feats {:number :sing, :def :def}}]}
+   {:rel :nsubj,
+    :entity :svc/proxy,
+    :lex :lex/proxy,
+    :pos :noun,
+    :feats {:number :sing, :def :def}}
+   {:rel :xcomp,
+    :lex :lex/scale,
+    :pos :verb,
+    :feats {:form :inf},
+    :deps
+    [{:rel :obj,
+      :entity :svc/workers,
+      :lex :lex/worker,
+      :pos :noun,
+      :feats {:number :plur, :def :def}}]}]}
+ {:lex :lex/restart,
+  :pos :verb,
+  :feats {:tense :fut},
+  :deps
+  [{:rel :nsubj,
+    :entity :svc/balancer,
+    :lex :lex/balancer,
+    :pos :noun,
+    :feats {:number :sing, :def :def}}
+   {:rel :obj,
+    :entity :svc/queue,
+    :lex :lex/queue,
+    :pos :noun,
+    :feats {:number :sing, :def :def}}]}
+ {:lex :lex/scale,
+  :pos :verb,
+  :feats {:tense :fut},
+  :deps
+  [{:rel :nsubj,
+    :entity :svc/proxy,
+    :lex :lex/proxy,
+    :pos :noun,
+    :feats {:number :sing, :def :def}}
+   {:rel :obj,
+    :entity :svc/balancer,
+    :lex :lex/balancer,
+    :pos :noun,
+    :feats {:number :sing, :def :def}}]}]

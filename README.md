@@ -15,9 +15,9 @@ bb -m nlg.cli data/sample-ud-tree.edn data/lexicon.edn
 ```
 
 ```
-ru => Если очередь сообщений переполнилась, прокси-сервер должен масштабировать воркеров. Они очистят её. Он перезапустит их.
-fr => Si la file de messages est saturée, le serveur proxy doit redimensionner les travailleurs. Ils la videront. Il les redémarrera.
-tp => Poki-toki[:svc/queue] li suli-ike la, ilo[:svc/proxy] o suli e ilo-pali[:svc/workers]. Ona li weka-ike e ona. Ona li open-sin e ona.
+ru => Если очередь сообщений переполнилась, прокси-сервер должен масштабировать воркеров. Балансировщик перезапустит её. Прокси-сервер масштабирует балансировщик.
+fr => Si la file de messages est saturée, le serveur proxy doit redimensionner les travailleurs. Le répartiteur la redémarrera. Le serveur proxy redimensionnera le répartiteur.
+tp => Poki-toki[:svc/queue] li suli-ike la, ilo[:svc/proxy] o suli e ilo-pali[:svc/workers]. Ilo-wan[:svc/balancer] li open-sin e ona. Ilo[:svc/proxy] li suli e ilo-wan[:svc/balancer].
 ```
 
 

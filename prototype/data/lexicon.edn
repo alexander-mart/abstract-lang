@@ -27,6 +27,12 @@
    {:sing {:nom "очередь сообщений", :acc "очередь сообщений"}}},
   :fr {:gender :fem, :forms {:sing "file de messages"}},
   :tp {:lemma "poki-toki[:svc/queue]"}},
+ :lex/balancer
+ {:ru
+  {:gender :masc,
+   :forms {:sing {:nom "балансировщик", :acc "балансировщик"}}},
+  :fr {:gender :masc, :forms {:sing "répartiteur"}},
+  :tp {:lemma "ilo-wan[:svc/balancer]"}},
  :lex/overflow
  {:ru
   {:forms
