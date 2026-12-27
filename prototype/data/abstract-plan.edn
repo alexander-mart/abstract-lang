@@ -1,0 +1,5 @@
+[[:cond
+  [:overflow :svc/queue]
+  [:must [:scale :svc/proxy :svc/workers]]]
+ [:fut [:restart :svc/balancer :svc/queue]]
+ [:fut [:scale :svc/proxy :svc/balancer]]]

@@ -1,0 +1,6 @@
+{:svc/db {:lex :lex/db, :number :sing},
+ :svc/proxy {:lex :lex/proxy, :number :sing},
+ :svc/queue {:lex :lex/queue, :number :sing},
+ :svc/workers {:lex :lex/worker, :number :plur},
+ :svc/balancer {:lex :lex/balancer, :number :sing},
+ :user/request {:lex :lex/request, :number :plur}}
