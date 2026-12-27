@@ -16,7 +16,7 @@
    :lex   :lex/block
    :pos   :verb
    :feats {:form :inf}
-   :deps  [{:rel   :obj
-            :lex   :lex/request
-            :pos   :noun
+   :deps  [{:rel :obj
+            :lex :lex/request
+            :pos :noun
             :feats {:number :plur :def :def}}]}]}
