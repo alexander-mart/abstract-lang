@@ -15,9 +15,9 @@ bb -m nlg.cli data/sample-ud-tree.edn data/lexicon.edn
 ```
 
 ```
-ru => Если база данных упала, прокси-сервер должен блокировать запросы. Он перезапустит её.
-fr => Si la base de données est tombée, le serveur proxy doit bloquer les requêtes. Il la redémarrera.
-tp => Poki-sona[:svc/db] li pakala la, ilo[:svc/proxy] o pini e toki[:user/request]. Ona li open-sin e ona.
+ru => Если очередь сообщений переполнилась, прокси-сервер должен масштабировать воркеров. Они очистят её. Он перезапустит их.
+fr => Si la file de messages est saturée, le serveur proxy doit redimensionner les travailleurs. Ils la videront. Il les redémarrera.
+tp => Poki-toki[:svc/queue] li suli-ike la, ilo[:svc/proxy] o suli e ilo-pali[:svc/workers]. Ona li weka-ike e ona. Ona li open-sin e ona.
 ```
 
 
@@ -28,6 +28,7 @@ prototype/
 ├── data/
 │   ├── lexicon.edn          # Словарь лексем, родов и словоформ (позже заменится на Datalevin)
 │   ├── sample-discourse.edn # Демо-пример: память дискурса
+│   ├── sample-incident.edn  # Демо-пример: согласование родов, падежей, чисел
 │   └── sample-ud-tree.edn   # Демо-пример: входное семантическое UD-дерево
 └── src/
     └── nlg/
