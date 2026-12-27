@@ -1,21 +1,64 @@
-{:lex/if      {:ru {:lemma "если"}
-               :fr {:lemma "si"}
-               :tp {:lemma ""}}
- :lex/db      {:ru {:gender :fem  :forms {:sing {:nom "база данных" :acc "базу данных"}}}
-               :fr {:gender :fem  :forms {:sing "base de données"}}
-               :tp {:lemma "poki-sona[:svc/db]"}}
- :lex/fail    {:ru {:forms {:past {:masc "упал" :fem "упала" :plur "упали"}}}
-               :fr {:aux :etre :participle {:masc "tombé" :fem "tombée" :plur-fem "tombées"}}
-               :tp {:lemma "pakala"}}
- :lex/proxy   {:ru {:gender :masc :forms {:sing {:nom "прокси-сервер" :acc "прокси-сервер"}}}
-               :fr {:gender :masc :forms {:sing "serveur proxy"}}
-               :tp {:lemma "ilo[:svc/proxy]"}}
- :lex/must    {:ru {:forms {:pres {:masc "должен" :fem "должна" :plur "должны"}}}
-               :fr {:forms {:pres {:sing "doit" :plur "doivent"}}}
-               :tp {:lemma "o"}}
- :lex/block   {:ru {:forms {:inf "блокировать"}}
-               :fr {:forms {:inf "bloquer"}}
-               :tp {:lemma "pini"}}
- :lex/request {:ru {:gender :masc :forms {:plur {:nom "запросы" :acc "запросы"}}}
-               :fr {:gender :fem  :forms {:plur "requêtes"}}
-               :tp {:lemma "toki[:user/request]"}}}
+#:lex{:request
+      {:ru
+       {:gender :masc,
+        :forms {:plur {:nom "запросы", :acc "запросы"}}},
+       :fr {:gender :fem, :forms {:plur "requêtes"}},
+       :tp {:lemma "toki[:user/request]"}},
+      :must
+      {:ru
+       {:forms
+        {:pres {:masc "должен", :fem "должна", :plur "должны"}}},
+       :fr {:forms {:pres {:sing "doit", :plur "doivent"}}},
+       :tp {:lemma "o"}},
+      :restart
+      {:ru
+       {:forms
+        {:fut
+         {:masc "перезапустит",
+          :fem "перезапустит",
+          :plur "перезапустят"}}},
+       :fr
+       {:forms {:fut {:sing "redémarrera", :plur "redémarreront"}}},
+       :tp {:lemma "open-sin"}},
+      :block
+      {:ru {:forms {:inf "блокировать"}},
+       :fr {:forms {:inf "bloquer"}},
+       :tp {:lemma "pini"}},
+      :if {:ru {:lemma "если"}, :fr {:lemma "si"}, :tp {:lemma ""}},
+      :db
+      {:ru
+       {:gender :fem,
+        :forms {:sing {:nom "база данных", :acc "базу данных"}}},
+       :fr {:gender :fem, :forms {:sing "base de données"}},
+       :tp {:lemma "poki-sona[:svc/db]"}},
+      :fail
+      {:ru
+       {:forms {:past {:masc "упал", :fem "упала", :plur "упали"}}},
+       :fr
+       {:aux :etre,
+        :participle
+        {:masc "tombé", :fem "tombée", :plur-fem "tombées"}},
+       :tp {:lemma "pakala"}},
+      :proxy
+      {:ru
+       {:gender :masc,
+        :forms {:sing {:nom "прокси-сервер", :acc "прокси-сервер"}}},
+       :fr {:gender :masc, :forms {:sing "serveur proxy"}},
+       :tp {:lemma "ilo[:svc/proxy]"}},
+      :pron-3pl
+      {:ru
+       {:forms
+        {:masc {:nom "они", :acc "их"}, :fem {:nom "они", :acc "их"}}},
+       :fr
+       {:forms
+        {:masc {:nom "ils", :acc "les"},
+         :fem {:nom "elles", :acc "les"}}},
+       :tp {:lemma "ona"}},
+      :pron-3sg
+      {:ru
+       {:forms
+        {:masc {:nom "он", :acc "его"}, :fem {:nom "она", :acc "её"}}},
+       :fr
+       {:forms
+        {:masc {:nom "il", :acc "le"}, :fem {:nom "elle", :acc "la"}}},
+       :tp {:lemma "ona"}}}

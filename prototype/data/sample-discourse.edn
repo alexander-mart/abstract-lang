@@ -1,0 +1,27 @@
+[{:lex   :lex/must
+  :pos   :verb
+  :feats {:tense :pres :mood :ind}
+  :deps
+  [{:rel   :advcl
+    :lex   :lex/fail
+    :pos   :verb
+    :feats {:tense :past :aspect :perf}
+    :deps  [{:rel :mark :lex :lex/if :pos :sconj}
+            {:rel :nsubj :entity :svc/db :lex :lex/db :pos :noun :feats {:number :sing :def :def}}]}
+   {:rel    :nsubj
+    :entity :svc/proxy
+    :lex    :lex/proxy
+    :pos    :noun
+    :feats  {:number :sing :def :def}}
+   {:rel   :xcomp
+    :lex   :lex/block
+    :pos   :verb
+    :feats {:form :inf}
+    :deps  [{:rel :obj :entity :user/requests :lex :lex/request :pos :noun :feats {:number :plur :def :def}}]}]}
+
+ {:lex   :lex/restart
+  :pos   :verb
+  :feats {:tense :fut}
+  :deps
+  [{:rel :nsubj :entity :svc/proxy :lex :lex/proxy :pos :noun :feats {:number :sing :def :def}}
+   {:rel :obj   :entity :svc/db    :lex :lex/db    :pos :noun :feats {:number :sing :def :def}}]}]
